@@ -1,0 +1,266 @@
+{
+  "args": {
+    "run": "D:\\anttiluode\\MustDoCombos\\..\\PlatonicDreamProjector\\runs\\qwen17",
+    "projector": "D:\\anttiluode\\MustDoCombos\\..\\PlatonicDreamProjector",
+    "path": "dog,coffee,beetle,goat",
+    "betas": "1,0.5,0.25",
+    "map": "procrustes",
+    "inbetween": 3,
+    "alpha": 1.5,
+    "seed": 7,
+    "size": 768,
+    "nsteps": 25,
+    "guidance": 5.0,
+    "offload": false,
+    "out": null,
+    "dry": false
+  },
+  "path": [
+    "dog",
+    "coffee",
+    "beetle",
+    "goat"
+  ],
+  "frames": [
+    {
+      "beta": 1.0,
+      "frame": 0,
+      "label": "dog",
+      "ramp": 0.0,
+      "kind": "animal",
+      "cos_to_unfiltered": 1.0
+    },
+    {
+      "beta": 1.0,
+      "frame": 1,
+      "label": "dog>coffee 0.33",
+      "ramp": 0.3170112113795736,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999996746
+    },
+    {
+      "beta": 1.0,
+      "frame": 2,
+      "label": "dog>coffee 0.67",
+      "ramp": 0.6340224227591472,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9999999999999188
+    },
+    {
+      "beta": 1.0,
+      "frame": 3,
+      "label": "coffee",
+      "ramp": 0.9510336341387208,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9999999999999639
+    },
+    {
+      "beta": 1.0,
+      "frame": 4,
+      "label": "coffee>beetle 0.33",
+      "ramp": 0.8488734042711858,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9999999999999547
+    },
+    {
+      "beta": 1.0,
+      "frame": 5,
+      "label": "coffee>beetle 0.67",
+      "ramp": 0.8572944404240741,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9999999999999556
+    },
+    {
+      "beta": 1.0,
+      "frame": 6,
+      "label": "beetle",
+      "ramp": 0.9734310846548542,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999656
+    },
+    {
+      "beta": 1.0,
+      "frame": 7,
+      "label": "beetle>goat 0.33",
+      "ramp": 0.8375177233759241,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999536
+    },
+    {
+      "beta": 1.0,
+      "frame": 8,
+      "label": "beetle>goat 0.67",
+      "ramp": 0.8019632997476623,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999493
+    },
+    {
+      "beta": 1.0,
+      "frame": 9,
+      "label": "goat",
+      "ramp": 0.8790310962033311,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999579
+    },
+    {
+      "beta": 0.5,
+      "frame": 0,
+      "label": "dog",
+      "ramp": 0.0,
+      "kind": "animal",
+      "cos_to_unfiltered": 1.0
+    },
+    {
+      "beta": 0.5,
+      "frame": 1,
+      "label": "dog>coffee 0.33",
+      "ramp": 0.3170112113795736,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999993492
+    },
+    {
+      "beta": 0.5,
+      "frame": 2,
+      "label": "dog>coffee 0.67",
+      "ramp": 0.6340224227591472,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9108674541988182
+    },
+    {
+      "beta": 0.5,
+      "frame": 3,
+      "label": "coffee",
+      "ramp": 0.9510336341387208,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9486497498223962
+    },
+    {
+      "beta": 0.5,
+      "frame": 4,
+      "label": "coffee>beetle 0.33",
+      "ramp": 0.8488734042711858,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9238842920668434
+    },
+    {
+      "beta": 0.5,
+      "frame": 5,
+      "label": "coffee>beetle 0.67",
+      "ramp": 0.8572944404240741,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.9017010991926169
+    },
+    {
+      "beta": 0.5,
+      "frame": 6,
+      "label": "beetle",
+      "ramp": 0.9734310846548542,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999309
+    },
+    {
+      "beta": 0.5,
+      "frame": 7,
+      "label": "beetle>goat 0.33",
+      "ramp": 0.8375177233759241,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999067
+    },
+    {
+      "beta": 0.5,
+      "frame": 8,
+      "label": "beetle>goat 0.67",
+      "ramp": 0.8019632997476623,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999998983
+    },
+    {
+      "beta": 0.5,
+      "frame": 9,
+      "label": "goat",
+      "ramp": 0.8790310962033311,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999999155
+    },
+    {
+      "beta": 0.25,
+      "frame": 0,
+      "label": "dog",
+      "ramp": 0.0,
+      "kind": "animal",
+      "cos_to_unfiltered": 1.0
+    },
+    {
+      "beta": 0.25,
+      "frame": 1,
+      "label": "dog>coffee 0.33",
+      "ramp": 0.3170112113795736,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999986987
+    },
+    {
+      "beta": 0.25,
+      "frame": 2,
+      "label": "dog>coffee 0.67",
+      "ramp": 0.6340224227591472,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.7549754812934092
+    },
+    {
+      "beta": 0.25,
+      "frame": 3,
+      "label": "coffee",
+      "ramp": 0.9510336341387208,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.8166973781316409
+    },
+    {
+      "beta": 0.25,
+      "frame": 4,
+      "label": "coffee>beetle 0.33",
+      "ramp": 0.8488734042711858,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.7403590217350604
+    },
+    {
+      "beta": 0.25,
+      "frame": 5,
+      "label": "coffee>beetle 0.67",
+      "ramp": 0.8572944404240741,
+      "kind": "drink",
+      "cos_to_unfiltered": 0.6450668795268041
+    },
+    {
+      "beta": 0.25,
+      "frame": 6,
+      "label": "beetle",
+      "ramp": 0.9734310846548542,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.999999999999862
+    },
+    {
+      "beta": 0.25,
+      "frame": 7,
+      "label": "beetle>goat 0.33",
+      "ramp": 0.8375177233759241,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999998136
+    },
+    {
+      "beta": 0.25,
+      "frame": 8,
+      "label": "beetle>goat 0.67",
+      "ramp": 0.8019632997476623,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999997967
+    },
+    {
+      "beta": 0.25,
+      "frame": 9,
+      "label": "goat",
+      "ramp": 0.8790310962033311,
+      "kind": "animal",
+      "cos_to_unfiltered": 0.9999999999998309
+    }
+  ]
+}
