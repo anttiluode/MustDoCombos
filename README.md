@@ -1,0 +1,178 @@
+# MustDoCombos
+
+The combinations with older repos that had to be done after the PlatonicDreamProjector morning (2 Dec 2026).
+One was run here on the saved vectors; four are written for the 3060, each with a CPU check.
+
+PerceptionLab / Antti Luode, with Claude (Opus 5.5). Helsinki, 2 December 2026.
+
+> Do not hype. Do not lie. Just show.
+
+## Where this comes from
+
+[PlatonicDreamProjector](https://github.com/anttiluode/PlatonicDreamProjector) reproduced Murphy & Brostow
+(arXiv 2611.33304) on a new pair. A rotation fitted on 329 words carries Qwen3-1.7B J-lens vectors into SDXL's
+text conditioning, retrieving the right held-out word 93–100% of the time. But a rotated push has only cos
+0.34–0.47 with SDXL's own direction, most of its length goes sideways, and the films turned to striped wallpaper.
+Later runs showed that object identity switches like a toggle while attributes flow, that a centroid of four
+animals is drawn as one prototype, and that in a three-slot scene the shared sentence summary leaks ("male cow")
+or a second person appears.
+
+Antti's thought the same day: *there is always a binding factor. A brain is always inside a context. An AI may be
+too, if it is engineered right.*
+
+## Combo 1 — which grain crosses between models? (run here: done)
+
+**Lineage:** Rakeisuus (semantic grain), Maatuska (hidden Matryoshka), Theory (iris, sibling average), Sihti (what bleeds out).
+
+Each of 361 bank words is split into its **kind** (centroid of one of 19 hand-made kinds: animal, food,
+building, …) and its **residue** (the rest). This is done the same way in Qwen's J-space and in each SDXL block. The
+rotation is fitted on 5/6 of the words, and all numbers are on the held-out sixth, over 20 splits. The null is the
+same split with random groups of the same sizes, since averaging alone makes any centroid cleaner.
+[`combo1_grain.py`](combo1_grain.py) · [results/grain.json](results/grain.json) · [log](results/grain.log)
+
+Held-out cosine with SDXL's own vector after rotation:
+
+| SDXL block | whole word | kind | random-group null | residue | random-group null | residue finds its own word among siblings (chance) |
+|---|---|---|---|---|---|---|
+| enc1 word | 0.33 | **0.97** | 0.92 | 0.30 | 0.37 | 0.72 (0.05) |
+| enc1 end-token | 0.40 | **0.95** | 0.84 | 0.33 | 0.43 | 0.78 (0.05) |
+| enc2 word | 0.27 | **0.97** | 0.94 | 0.24 | 0.31 | 0.69 (0.05) |
+| enc2 end-token | 0.25 | **0.94** | 0.86 | 0.18 | 0.29 | 0.45 (0.05) |
+| pooled | 0.31 | **0.96** | 0.89 | 0.26 | 0.35 | 0.72 (0.05) |
+
+- **The kind crosses almost perfectly, and better than random groups in every block.** The within-kind residue crosses *worse* than a random-group residue.
+- **The fine part is not lost.** The rotated residue still picks its own word out of its siblings 45–78% of the time, against 5% chance.
+- **The residue is most of a word.** The kind is only 14% of a word's energy in Qwen's J-space, against 14% in SDXL's word blocks and 21–26% in its end-token and pooled blocks. SDXL's sentence summary is the coarser, more "kind" channel, which fits where identity lived in the films and where the woman→man change leaked.
+- **This is where the sideways push came from.** About 86% of a rotated push is residue, which lands at cos ≈ 0.3.
+
+**Shrinking the residue before the rotation** means sending *kind + β·residue*, with the kind guessed from Qwen alone (nearest kind centroid, no labels):
+
+| block | β=0 | β=0.25 | β=0.5 | β=0.75 | β=1 (as now) |
+|---|---|---|---|---|---|
+| enc1 word | 0.24 | 0.33 | **0.36** | 0.35 | 0.33 |
+| enc1 end-token | 0.40 | **0.48** | 0.48 | 0.44 | 0.40 |
+| enc2 word | 0.24 | 0.31 | **0.31** | 0.29 | 0.27 |
+| enc2 end-token | 0.33 | **0.36** | 0.33 | 0.28 | 0.25 |
+| pooled | 0.33 | **0.40** | 0.38 | 0.35 | 0.32 |
+
+Blurring the fine grain by half or more gains +0.03 to +0.11, about what ridge regression gained over the rotation,
+with nothing fitted. A film step inside one kind (dog→horse) crosses worse (0.15–0.30) than a step across kinds
+(0.25–0.41), because a within-kind step is pure residue.
+
+**Reading.** The shared, "Platonic" part between the two models is mostly the coarse level of the concept tree. The
+fine level is largely each model's own. In Theory's Bridge run a label-free grain knob failed as a *repair inside* one
+model. Here a concept-tree grain knob helps as a *filter on the bus between* models.
+
+**Limits.** These are cosines on 387 concrete nouns with hand-made kinds, one model pair and one layer, not images.
+Combo 2 is the image test.
+
+## Combo 2 — the grain iris on the film (3060, ~6 min)
+
+[`combo2_grain_film.py`](combo2_grain_film.py) renders the morning's wallpaper path dog → coffee → beetle → goat
+at β = 1, 0.5 and 0.25 on the same seed. The push *length* is kept from the unfiltered path, so β only turns the
+push toward the kind; it never makes it weaker. β = 1 is exactly `dream.py`. Only the frames that cross kinds change
+direction (frames 2–5, dog→coffee→beetle), and those are the frames that went striped.
+Output: `runs/grainfilm_*/grid.jpg`, one row per β.
+
+**Prediction:** fewer striped frames at β ≤ 0.5, coffee and beetle staying photographic. The cost could be that
+in-between frames become a generic "drink" or "animal".
+
+## Combo 3 — the capacity knee (3060, ~15 min)
+
+**Lineage:** Wutz, Zazio & Weisz 2020 (parietal alpha bursts individuate up to about 4 objects, then fall back to
+the ensemble); scene.py; TuftSheet (local contexts under one sheet).
+
+[`combo3_slots.py`](combo3_slots.py) runs N = 1, 2, 3, 4, 6, 8 animals over 4 seeds in three arms:
+
+- **native:** the animals typed as text;
+- **slots:** "a photo of a dog, a dog, …", with each dog-slot pushed by its own rotated Qwen step, plus one summary push;
+- **rank1:** one noun slot pushed to the J-space centroid of the N animals, at full length.
+
+CLIP ViT-L/14 scores recall@N over a 24-animal pool (chance N/24).
+
+**Predictions:** native and slots both fall off after N ≈ 4; slots tracks native up to the knee; rank1 stays near
+one animal at every N. A knee in the generator would be the same capacity curve as the parietal result, in a
+machine. No knee would be a result too: it would mean the generator's limit is elsewhere.
+
+## Combo 4 — Jalanjälki's footprint, with a null (3060, ~10 min)
+
+**Correction found while building this.** The projector's `runs/qwen17` used `Qwen/Qwen3-1.7B`. That is the
+*post-trained* model; the base is `Qwen/Qwen3-1.7B-Base`. The projector README says the opposite. So this
+morning's Qwen→SDXL rotation came from a post-trained model, which the paper only touched through persona vectors.
+
+[`combo4_footprint.py`](combo4_footprint.py) computes the base J on the same 64 WikiText windows and reuses the
+post-trained J already in `runs/qwen17`. It covers the noun bank plus about 50 "register" words (refusal, sorry,
+unethical, assistant…) and reports:
+
+- whether post-training kept the coordinates: cosine with no map, and a held-out Procrustes fit;
+- the footprint F = v_post − c·v_base;
+- the **kind share of the footprint**: is X a move of whole kinds or of single words?
+- which kind moved most, and where the register kind moved to.
+
+**Predictions:** coordinates nearly kept (cos > 0.8 with no map); the footprint coarser than the words themselves;
+the register kind moves most. That would be Oct 6's "judgement / refusal / distrust" cluster, seen as a kind-level
+shift.
+
+## Combo 5 — context, the binding factor (3060, ~2 min)
+
+[`combo5_context.py`](combo5_context.py) reads 63 words inside eight scenes (neutral, farm, sea, kitchen, battle,
+fairy tale, city, space) at Qwen's layer 23. Each state is read through Qwen's own J-space, giving one number per
+bank word. It compares three kinds of change:
+
+- **context:** the same word in a scene, against the neutral sentence;
+- **sibling:** the word swapped for one of the same kind;
+- **cross:** the word swapped for one of another kind.
+
+For each it reports the **kind share**: how much of the change is "every word of a kind moving together"
+(random ≈ 0.05). It also reports which kinds each scene lifts, and whether the word still wins its own readout
+inside the scene.
+
+**Prediction:** kind share context > cross > sibling, with context well above chance.
+
+If context acts mostly on the kind channel, the pieces fit together:
+
+- the context is the part that crosses between models (combo 1, cos ≈ 0.95);
+- the objects are addressed slots (scene.py, combo 3);
+- the fine residues stay with each model (combo 1, cos ≈ 0.3).
+
+That gives the outside matrix from this morning a concrete shape: **a shared matrix that holds the scene in kind
+coordinates, addressed slots for the things in it, and each frozen model keeping its own residues.**
+
+## Where this points: the mathematical version
+
+A mathematical problem is also a persistent context with addressed objects inside it. The constraints are the
+scene; the variables, terms and lemmas are the slots. A good transformation changes one slot while the relations
+that must stay true hold. That is the scene.py binding test (cow → horse while the woman and the farm hold) in
+another medium. Coloring and ProofSearchExperiments already have exact checkers that could act as the context's
+judge.
+
+Antti's image: light shining on a wall *is* an equation; change the context (the light, the wall) and you see the
+equation change. In these terms, the context lives in the shared coarse channel and the equation is what it casts on
+the addressed slots. That is a picture, not a result. Combo 5 is the first measurement that can say whether context
+really lives in the coarse channel.
+
+## Run (Windows, RTX 3060)
+
+Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17` must contain `jspace.npz`,
+`sdxl_blocks.npz` and `maps.npz`. Then run:
+
+```
+python3.13 combo1_grain.py          REM CPU, seconds (already in results/)
+python3.13 combo5_context.py        REM Qwen3-1.7B, ~2 min
+python3.13 combo2_grain_film.py     REM SDXL, ~6 min
+python3.13 combo3_slots.py          REM SDXL + CLIP, ~15 min (downloads CLIP ViT-L/14, ~1.7 GB)
+python3.13 combo4_footprint.py      REM Qwen3-1.7B-Base J (~9 min) + post-trained readout
+```
+
+or `run_all.bat`. Every script takes `--run` and `--projector` if the folders are elsewhere; the GPU scripts take
+`--dry` to print the plan only.
+
+## Checks (CPU, no downloads)
+
+- `tests/test_slots.py`: each slot's push lands only on its own tokens; the summary push only on end-token/padding and pooled; the prefix is never touched.
+- `tests/test_footprint.py`: on a planted world (register words shifted together), the analysis reports kept coordinates, a coarse footprint, and register on top.
+- `tests/test_context.py`: the analysis finds a planted kind-level context shift and not a word-level one; reading states under left padding matches reading them one by one on a tiny random Qwen3.
+- `combo2_grain_film.py --dry` was run on the real vectors with a stand-in map; only frames 2–5 change direction.
+
+Not done here: no SDXL, CLIP or Qwen run. This machine cannot reach Hugging Face. Combos 2–5 have not produced a
+real result yet.
