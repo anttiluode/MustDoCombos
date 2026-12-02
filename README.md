@@ -193,6 +193,35 @@ If context acts mostly on the kind channel, the pieces fit together:
 That gives the outside matrix from this morning a concrete shape: **a shared matrix that holds the scene in kind
 coordinates, addressed slots for the things in it, and each frozen model keeping its own residues.**
 
+### Result (3060) — [results/context.json](results/context.json)
+
+| change | kind share |
+|---|---|
+| **context** (scene vs neutral, same word) | **0.27** |
+| cross (word swapped across kinds) | 0.29 |
+| sibling (word swapped within a kind) | 0.18 |
+| random change | 0.05 |
+
+- **Context acts on the kind channel, about five times chance, as strongly as swapping the word for one of another kind.** The predicted order context > cross did not hold: context ≈ cross, and both are above sibling.
+- **Each scene lifts the kinds it should:**
+
+  | scene | most-lifted kinds |
+  |---|---|
+  | kitchen | kitchen, furniture, food |
+  | battle | war, matter |
+  | fairy tale | myth |
+  | space | sky, vehicle |
+  | sea | land, vehicle, myth |
+  | farm | plant, animal |
+  | city | plant, music, person (the weakest fit) |
+
+  None of this was given to the model; it is read straight from Qwen's own J-space.
+- **The object survives the context.** Inside a scene the word still wins its own readout 84–92% of the time, against 98% in the neutral sentence. Context costs a few points of identity and moves the kind.
+
+So the first piece of the outside matrix has evidence behind it: in Qwen, context lives mostly in the coarse kind
+coordinates, the part combo 1 found crosses to SDXL at cos ≈ 0.95, while the word keeps its identity. One model,
+one layer, eight hand-written scenes.
+
 ## Where this points: the mathematical version
 
 A mathematical problem is also a persistent context with addressed objects inside it. The constraints are the
