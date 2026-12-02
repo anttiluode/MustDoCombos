@@ -113,6 +113,18 @@ unethical, assistant…) and reports:
 the register kind moves most. That would be Oct 6's "judgement / refusal / distrust" cluster, seen as a kind-level
 shift.
 
+### Result (run on the 3060, 2 Dec 2026) — [results/footprint.json](results/footprint.json)
+
+| prediction | measured | |
+|---|---|---|
+| coordinates kept | cos(v_base, v_post) with **no map**: mean **0.986**, min 0.957 | held |
+| footprint coarser than the words | kind share of the footprint **0.109**, below the words' own 0.142 (shuffled-label null 0.047) | **failed** |
+| register moves most | register first, but barely: 0.177 relative footprint against 0.155–0.171 for every other kind | held, weakly |
+
+- **Post-training is a small, mostly per-word edit.** The footprint is 16.6% of a word's norm, with a global scale of 0.97. It has some kind structure (0.109 against a 0.047 null), but less than the words themselves. X is not a move of whole kinds.
+- **The words that moved most are the assistant's own voice.** In order: *sorry* (0.29, the largest of every word measured), *certainly*, *forbidden*, *assistant*, *worrying*, *unsure*, *consult*, *unable*, *unwilling*. This is Oct 6's refusal/hedging cluster, found again by a different method. *Safety* and *privacy* are among the **least** moved words of all (0.138–0.139). Post-training changed how the model hedges and apologises, not the words that name the topics.
+- **A lesson for the rotation itself.** A Procrustes rotation fitted on half the words gives a held-out cosine of only 0.33, where the plain identity gives 0.986. With about 200 fitting words in 2048 dimensions, a fitted rotation can only act on a span of at most about 200 dimensions and throws the rest away. The same limit applies to the Qwen→SDXL maps, which are fitted on 329 words (at most 328 dimensions). For two models from the same initialisation, identity is the right null. The register centroid's shift points nowhere readable: its nearest bank words (kettle, bamboo, sand) are at cos ≤ 0.09.
+
 ## Combo 5 — context, the binding factor (3060, ~2 min)
 
 [`combo5_context.py`](combo5_context.py) reads 63 words inside eight scenes (neutral, farm, sea, kitchen, battle,
