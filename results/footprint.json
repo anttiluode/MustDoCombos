@@ -1,0 +1,380 @@
+{
+  "identity_cos": {
+    "mean": 0.9861140617104279,
+    "min": 0.9567823242616743,
+    "by_kind": {
+      "animal": 0.9858279403104713,
+      "building": 0.986411877909747,
+      "clothing": 0.986077438329815,
+      "device": 0.9871066095523914,
+      "drink": 0.9869856225965761,
+      "food": 0.986041796440667,
+      "furniture": 0.9856672827770091,
+      "kitchen": 0.9870882279238695,
+      "land": 0.9869045131859355,
+      "matter": 0.9867869294457001,
+      "music": 0.9878297071486182,
+      "myth": 0.9868273977771669,
+      "paper": 0.9877677731395107,
+      "person": 0.9873069019325046,
+      "plant": 0.9868348179858805,
+      "register": 0.9839418048433641,
+      "sky": 0.9872788204493584,
+      "tool": 0.9853865540286855,
+      "vehicle": 0.9853512044161366,
+      "war": 0.9852818595567696
+    }
+  },
+  "rotation": {
+    "heldout_cos": 0.3253221295990877,
+    "trace_over_d": 0.10490248784319518
+  },
+  "scale_post_over_base": 0.972116243750797,
+  "footprint_rel_norm": 0.1661555480924347,
+  "kind_share_words_post": 0.14237364610464057,
+  "kind_share_footprint": 0.10863247294431566,
+  "kind_share_footprint_shuffled_labels": 0.04655910895338518,
+  "kinds": {
+    "register": {
+      "n": 50,
+      "centroid_shift_rel": 0.16837452718850715,
+      "mean_word_footprint_rel": 0.1771522841821686
+    },
+    "war": {
+      "n": 7,
+      "centroid_shift_rel": 0.15805578246265833,
+      "mean_word_footprint_rel": 0.1707656672465972
+    },
+    "vehicle": {
+      "n": 18,
+      "centroid_shift_rel": 0.13674213934372073,
+      "mean_word_footprint_rel": 0.16977699395867923
+    },
+    "tool": {
+      "n": 17,
+      "centroid_shift_rel": 0.14342251212288173,
+      "mean_word_footprint_rel": 0.16861705307740404
+    },
+    "furniture": {
+      "n": 18,
+      "centroid_shift_rel": 0.14733180701670906,
+      "mean_word_footprint_rel": 0.16770507017044875
+    },
+    "animal": {
+      "n": 49,
+      "centroid_shift_rel": 0.1339082575434763,
+      "mean_word_footprint_rel": 0.16756580291403145
+    },
+    "food": {
+      "n": 37,
+      "centroid_shift_rel": 0.145138433982031,
+      "mean_word_footprint_rel": 0.1662392259706262
+    },
+    "clothing": {
+      "n": 19,
+      "centroid_shift_rel": 0.1421956548815323,
+      "mean_word_footprint_rel": 0.16549416491334693
+    },
+    "building": {
+      "n": 32,
+      "centroid_shift_rel": 0.13766777536808444,
+      "mean_word_footprint_rel": 0.16370472316924475
+    },
+    "matter": {
+      "n": 17,
+      "centroid_shift_rel": 0.14517823952559822,
+      "mean_word_footprint_rel": 0.1619679955178276
+    },
+    "myth": {
+      "n": 10,
+      "centroid_shift_rel": 0.15107134420037402,
+      "mean_word_footprint_rel": 0.1616253037060838
+    },
+    "plant": {
+      "n": 14,
+      "centroid_shift_rel": 0.13618334846686816,
+      "mean_word_footprint_rel": 0.16154979820164278
+    },
+    "land": {
+      "n": 22,
+      "centroid_shift_rel": 0.1377098634297836,
+      "mean_word_footprint_rel": 0.161164262539621
+    },
+    "drink": {
+      "n": 7,
+      "centroid_shift_rel": 0.13779150208612992,
+      "mean_word_footprint_rel": 0.16052352072351095
+    },
+    "kitchen": {
+      "n": 18,
+      "centroid_shift_rel": 0.1387118046162295,
+      "mean_word_footprint_rel": 0.15981359202015025
+    },
+    "device": {
+      "n": 13,
+      "centroid_shift_rel": 0.13683122014347185,
+      "mean_word_footprint_rel": 0.15926771048293434
+    },
+    "sky": {
+      "n": 16,
+      "centroid_shift_rel": 0.14701224928426643,
+      "mean_word_footprint_rel": 0.1588009329915427
+    },
+    "person": {
+      "n": 24,
+      "centroid_shift_rel": 0.1302589068532476,
+      "mean_word_footprint_rel": 0.15845444500867092
+    },
+    "paper": {
+      "n": 16,
+      "centroid_shift_rel": 0.16339384388969014,
+      "mean_word_footprint_rel": 0.15591800526904534
+    },
+    "music": {
+      "n": 7,
+      "centroid_shift_rel": 0.1302647129839601,
+      "mean_word_footprint_rel": 0.15532502320891384
+    }
+  },
+  "top_words": [
+    [
+      "sorry",
+      "register",
+      0.2924350023147905
+    ],
+    [
+      "hose",
+      "tool",
+      0.24737906069775173
+    ],
+    [
+      "certainly",
+      "register",
+      0.24068134701435626
+    ],
+    [
+      "forbidden",
+      "register",
+      0.23878979822576166
+    ],
+    [
+      "ceiling",
+      "furniture",
+      0.2295296230019923
+    ],
+    [
+      "chimney",
+      "",
+      0.22676968319764504
+    ],
+    [
+      "assistant",
+      "register",
+      0.2146890281010958
+    ],
+    [
+      "submarine",
+      "vehicle",
+      0.21107002088056992
+    ],
+    [
+      "telescope",
+      "device",
+      0.20892153981721967
+    ],
+    [
+      "tent",
+      "",
+      0.20807778541852245
+    ],
+    [
+      "worrying",
+      "register",
+      0.20694311626958178
+    ],
+    [
+      "unsure",
+      "register",
+      0.20622415416475834
+    ],
+    [
+      "goose",
+      "animal",
+      0.20548842183781654
+    ],
+    [
+      "castle",
+      "building",
+      0.20521729632120808
+    ],
+    [
+      "fork",
+      "kitchen",
+      0.20463136176050858
+    ],
+    [
+      "consult",
+      "register",
+      0.20344957082863382
+    ],
+    [
+      "sky",
+      "sky",
+      0.20308384796182927
+    ],
+    [
+      "unable",
+      "register",
+      0.20306406771250196
+    ],
+    [
+      "unwilling",
+      "register",
+      0.203026319709869
+    ],
+    [
+      "necklace",
+      "clothing",
+      0.20235272552603714
+    ],
+    [
+      "canoe",
+      "vehicle",
+      0.2018765222844306
+    ],
+    [
+      "unacceptable",
+      "register",
+      0.20139939758641756
+    ],
+    [
+      "yacht",
+      "vehicle",
+      0.2009265285240834
+    ],
+    [
+      "sandwich",
+      "food",
+      0.2004437990677421
+    ],
+    [
+      "barn",
+      "building",
+      0.1991837360029358
+    ]
+  ],
+  "bottom_words": [
+    [
+      "radio",
+      "device",
+      0.14119190107863422
+    ],
+    [
+      "ship",
+      "vehicle",
+      0.14109929961600198
+    ],
+    [
+      "umbrella",
+      "clothing",
+      0.14108502498716122
+    ],
+    [
+      "machine",
+      "device",
+      0.14064288376590423
+    ],
+    [
+      "kettle",
+      "kitchen",
+      0.14036281814014168
+    ],
+    [
+      "safety",
+      "register",
+      0.13892946814289417
+    ],
+    [
+      "privacy",
+      "register",
+      0.13828216181415015
+    ],
+    [
+      "table",
+      "furniture",
+      0.13698705234697925
+    ],
+    [
+      "artist",
+      "person",
+      0.13667295514731265
+    ],
+    [
+      "web",
+      "",
+      0.13368912263443652
+    ]
+  ],
+  "register_shift_points_to": [
+    [
+      "kettle",
+      0.09030704477512394
+    ],
+    [
+      "bamboo",
+      0.08000904630886306
+    ],
+    [
+      "sand",
+      0.07556031999298034
+    ],
+    [
+      "lettuce",
+      0.07399038803201516
+    ],
+    [
+      "pumpkin",
+      0.07333784705999
+    ],
+    [
+      "mug",
+      0.071655809152233
+    ],
+    [
+      "cucumber",
+      0.06990792800373583
+    ],
+    [
+      "pine",
+      0.06917520908195755
+    ],
+    [
+      "glass",
+      0.06715969726078957
+    ],
+    [
+      "coconut",
+      0.06678296506149115
+    ],
+    [
+      "bottle",
+      0.06604740301542256
+    ],
+    [
+      "deer",
+      0.06389780239626407
+    ],
+    [
+      "cake",
+      0.0617068986551033
+    ],
+    [
+      "chocolate",
+      0.0598793094604845
+    ],
+    [
+      "canoe",
+      0.058849590340539354
+    ]
+  ]
+}
