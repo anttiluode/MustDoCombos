@@ -77,6 +77,23 @@ Output: `runs/grainfilm_*/grid.jpg`, one row per β.
 **Prediction:** fewer striped frames at β ≤ 0.5, coffee and beetle staying photographic. The cost could be that
 in-between frames become a generic "drink" or "animal".
 
+### Result (3060, seed 7, procrustes map) — [grid](runs/grainfilm_dog_coffee_beetle_goat_procrustes_s7_142728/grid.jpg)
+
+![grain film](runs/grainfilm_dog_coffee_beetle_goat_procrustes_s7_142728/grid.jpg)
+
+Rows from top: β = 1, 0.5, 0.25. As planned, frames 0–1 and 6–9 are pixel-identical across rows (no kind crossing there).
+
+| frame | β = 1 (dream.py) | β = 0.5 | β = 0.25 |
+|---|---|---|---|
+| 2 (⅔ dog→coffee) | beige stripes | plaid with faint objects | **the dog still there**, on a plaid floor |
+| 3 (coffee) | rows of beans as wallpaper | shelves of jars | **one cup of coffee** on a checked cloth |
+| 4 (⅓ coffee→beetle) | tiled collage | shelves of jars | **a cup and saucer** |
+| 5 (⅔ coffee→beetle) | beetles on pink wallpaper | plaid | plaid with a glass |
+
+- **Turning the push toward the kind turned "coffee" from stuff into a thing.** At β = 1 coffee is granular stuff (beans in rows); at β = 0.25 it is one cup. The residue of "coffee" was the beans; its kind ("drink") is drawn as a vessel. This is the morning's thing/stuff reading, controlled by one knob.
+- **The stripes did not vanish; they moved into the background as checked cloth.** The wallpaper is partly the residue and partly something else. One seed, one path: an observation, not a statistic.
+- Frame 5 lost its beetles at β ≤ 0.5: the push there points to "drink"-kind still, so the beetle arrives only at frame 6.
+
 ## Combo 3 — the capacity knee (3060, ~15 min)
 
 **Lineage:** Wutz, Zazio & Weisz 2020 (parietal alpha bursts individuate up to about 4 objects, then fall back to
@@ -93,6 +110,32 @@ CLIP ViT-L/14 scores recall@N over a 24-animal pool (chance N/24).
 **Predictions:** native and slots both fall off after N ≈ 4; slots tracks native up to the knee; rank1 stays near
 one animal at every N. A knee in the generator would be the same capacity curve as the parietal result, in a
 machine. No knee would be a result too: it would mean the generator's limit is elsewhere.
+
+### Result (3060, ridge map, 4 seeds) — sheets: [native](runs/slots_ridge_144051/sheet_native.jpg) · [slots](runs/slots_ridge_144051/sheet_slots.jpg) · [rank1](runs/slots_ridge_144051/sheet_rank1.jpg)
+
+**The CLIP score could not tell the arms apart, and the pictures can.** recall@N (CLIP, chance N/24):
+
+| N | 1 | 2 | 3 | 4 | 6 | 8 |
+|---|---|---|---|---|---|---|
+| native | 1.00 | 1.00 | 0.67 | 0.62 | 0.67 | 0.53 |
+| slots | 1.00 | 0.62 | 0.58 | 0.50 | 0.50 | 0.53 |
+| rank1 | 1.00 | 0.62 | 0.50 | 0.44 | 0.50 | 0.50 |
+
+A single hybrid animal (a tiger-owl) makes CLIP name two animals, so recall rewards chimeras. Counting the separate animals by eye in each image (4 seeds):
+
+| N | 1 | 2 | 3 | 4 | 6 | 8 |
+|---|---|---|---|---|---|---|
+| native | 1,1,1,1 | 2,2,2,2 | 3,3,3,2 | 4,4,4,~5 | grids of many, or 4–6 | grids of many, or 5–7 |
+| slots | 1,1,1,1 | 2,2,2,1 | 2,2,2,1 | 1,1,2,1 | 1,1,1,1 | 1,1,1,1 |
+| rank1 | 1,1,1,1 | 1,1,1,1 | 1,1,1,1 | 1,1,1,1 | 1,1,1,1 | 1,1,1,1 |
+
+- **native** individuates up to about 4. Above that SDXL changes strategy: it switches to *grids of cartoon tiles*, an ensemble layout rather than a crowd.
+- **rank1** is always one creature, and often a chimera: a lion-sheep at N=2, a tiger-owl at N=3, a rabbit-tiger at N=4. The centroid of a set is one prototype. Prediction held.
+- **slots** holds at most **2** separate animals and collapses to one by N = 4–6. Its failures are *binding* errors: at N=4 a **cat with a turtle's shell** (targets cat, tiger, owl, turtle), at N=6 an elephant-horse. The features arrive but attach to the wrong body. In human vision this is called an illusory conjunction (Treisman), and it happens when too many objects compete for attention.
+
+**Reading, joined to combo 1.** What crosses from Qwen into SDXL is mostly the *kind* (cos ≈ 0.95). What would keep four animals apart is each slot's *identity*, and identity is the residue, which crosses at ≈ 0.3. So the steered slots carry kind well and identity weakly. The one summary push points to the centroid of the set, the same rank-1 kind as the rank1 arm. The summary wins, and with more slots the weak identities fuse into one body. **The cross-model bus behaves like a capacity-limited ensemble channel: it carries the scene and the kind, and loses the individuals first.** The knee for the steered bus sits at about 2. SDXL's own (native) capacity is about 4.
+
+Limits: 4 seeds, counted by eye, one map. A proper count needs an object detector, not CLIP recall.
 
 ## Combo 4 — Jalanjälki's footprint, with a null (3060, ~10 min)
 
