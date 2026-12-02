@@ -1,0 +1,938 @@
+[
+  {
+    "n": 1,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "sheep"
+    ],
+    "file": "N1_s0_native.png",
+    "prompt": "a photo of a sheep"
+  },
+  {
+    "n": 1,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "sheep"
+    ],
+    "file": "N1_s0_slots.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "sheep"
+    ],
+    "file": "N1_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "frog"
+    ],
+    "file": "N1_s1_native.png",
+    "prompt": "a photo of a frog"
+  },
+  {
+    "n": 1,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "frog"
+    ],
+    "file": "N1_s1_slots.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "frog"
+    ],
+    "file": "N1_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "monkey"
+    ],
+    "file": "N1_s2_native.png",
+    "prompt": "a photo of a monkey"
+  },
+  {
+    "n": 1,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "monkey"
+    ],
+    "file": "N1_s2_slots.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "monkey"
+    ],
+    "file": "N1_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "bear"
+    ],
+    "file": "N1_s3_native.png",
+    "prompt": "a photo of a bear"
+  },
+  {
+    "n": 1,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "bear"
+    ],
+    "file": "N1_s3_slots.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 1,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "bear"
+    ],
+    "file": "N1_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 2,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "sheep",
+      "lion"
+    ],
+    "file": "N2_s0_native.png",
+    "prompt": "a photo of a sheep and a lion"
+  },
+  {
+    "n": 2,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "sheep",
+      "lion"
+    ],
+    "file": "N2_s0_slots.png",
+    "prompt": "a photo of a dog and a dog"
+  },
+  {
+    "n": 2,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "sheep",
+      "lion"
+    ],
+    "file": "N2_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 2,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "chicken",
+      "monkey"
+    ],
+    "file": "N2_s1_native.png",
+    "prompt": "a photo of a chicken and a monkey"
+  },
+  {
+    "n": 2,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "chicken",
+      "monkey"
+    ],
+    "file": "N2_s1_slots.png",
+    "prompt": "a photo of a dog and a dog"
+  },
+  {
+    "n": 2,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "chicken",
+      "monkey"
+    ],
+    "file": "N2_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 2,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "tiger",
+      "fox"
+    ],
+    "file": "N2_s2_native.png",
+    "prompt": "a photo of a tiger and a fox"
+  },
+  {
+    "n": 2,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "tiger",
+      "fox"
+    ],
+    "file": "N2_s2_slots.png",
+    "prompt": "a photo of a dog and a dog"
+  },
+  {
+    "n": 2,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "tiger",
+      "fox"
+    ],
+    "file": "N2_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 2,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "rabbit",
+      "sheep"
+    ],
+    "file": "N2_s3_native.png",
+    "prompt": "a photo of a rabbit and a sheep"
+  },
+  {
+    "n": 2,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "rabbit",
+      "sheep"
+    ],
+    "file": "N2_s3_slots.png",
+    "prompt": "a photo of a dog and a dog"
+  },
+  {
+    "n": 2,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "rabbit",
+      "sheep"
+    ],
+    "file": "N2_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 3,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "sheep",
+      "chicken",
+      "elephant"
+    ],
+    "file": "N3_s0_native.png",
+    "prompt": "a photo of a sheep, a chicken and a elephant"
+  },
+  {
+    "n": 3,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "sheep",
+      "chicken",
+      "elephant"
+    ],
+    "file": "N3_s0_slots.png",
+    "prompt": "a photo of a dog, a dog and a dog"
+  },
+  {
+    "n": 3,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "sheep",
+      "chicken",
+      "elephant"
+    ],
+    "file": "N3_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 3,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "squirrel",
+      "monkey",
+      "eagle"
+    ],
+    "file": "N3_s1_native.png",
+    "prompt": "a photo of a squirrel, a monkey and a eagle"
+  },
+  {
+    "n": 3,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "squirrel",
+      "monkey",
+      "eagle"
+    ],
+    "file": "N3_s1_slots.png",
+    "prompt": "a photo of a dog, a dog and a dog"
+  },
+  {
+    "n": 3,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "squirrel",
+      "monkey",
+      "eagle"
+    ],
+    "file": "N3_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 3,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "tiger",
+      "owl",
+      "wolf"
+    ],
+    "file": "N3_s2_native.png",
+    "prompt": "a photo of a tiger, a owl and a wolf"
+  },
+  {
+    "n": 3,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "tiger",
+      "owl",
+      "wolf"
+    ],
+    "file": "N3_s2_slots.png",
+    "prompt": "a photo of a dog, a dog and a dog"
+  },
+  {
+    "n": 3,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "tiger",
+      "owl",
+      "wolf"
+    ],
+    "file": "N3_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 3,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "sheep",
+      "tiger",
+      "rabbit"
+    ],
+    "file": "N3_s3_native.png",
+    "prompt": "a photo of a sheep, a tiger and a rabbit"
+  },
+  {
+    "n": 3,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "sheep",
+      "tiger",
+      "rabbit"
+    ],
+    "file": "N3_s3_slots.png",
+    "prompt": "a photo of a dog, a dog and a dog"
+  },
+  {
+    "n": 3,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "sheep",
+      "tiger",
+      "rabbit"
+    ],
+    "file": "N3_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "eagle",
+      "sheep",
+      "elephant",
+      "monkey"
+    ],
+    "file": "N4_s0_native.png",
+    "prompt": "a photo of a eagle, a sheep, a elephant and a monkey"
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "eagle",
+      "sheep",
+      "elephant",
+      "monkey"
+    ],
+    "file": "N4_s0_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "eagle",
+      "sheep",
+      "elephant",
+      "monkey"
+    ],
+    "file": "N4_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "cat",
+      "tiger",
+      "owl",
+      "turtle"
+    ],
+    "file": "N4_s1_native.png",
+    "prompt": "a photo of a cat, a tiger, a owl and a turtle"
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "cat",
+      "tiger",
+      "owl",
+      "turtle"
+    ],
+    "file": "N4_s1_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "cat",
+      "tiger",
+      "owl",
+      "turtle"
+    ],
+    "file": "N4_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "lion",
+      "wolf",
+      "duck",
+      "squirrel"
+    ],
+    "file": "N4_s2_native.png",
+    "prompt": "a photo of a lion, a wolf, a duck and a squirrel"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "lion",
+      "wolf",
+      "duck",
+      "squirrel"
+    ],
+    "file": "N4_s2_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "lion",
+      "wolf",
+      "duck",
+      "squirrel"
+    ],
+    "file": "N4_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "rabbit",
+      "tiger",
+      "squirrel",
+      "sheep"
+    ],
+    "file": "N4_s3_native.png",
+    "prompt": "a photo of a rabbit, a tiger, a squirrel and a sheep"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "rabbit",
+      "tiger",
+      "squirrel",
+      "sheep"
+    ],
+    "file": "N4_s3_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "rabbit",
+      "tiger",
+      "squirrel",
+      "sheep"
+    ],
+    "file": "N4_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "tiger",
+      "pig",
+      "owl",
+      "duck",
+      "elephant",
+      "deer"
+    ],
+    "file": "N6_s0_native.png",
+    "prompt": "a photo of a tiger, a pig, a owl, a duck, a elephant and a deer"
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "tiger",
+      "pig",
+      "owl",
+      "duck",
+      "elephant",
+      "deer"
+    ],
+    "file": "N6_s0_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "tiger",
+      "pig",
+      "owl",
+      "duck",
+      "elephant",
+      "deer"
+    ],
+    "file": "N6_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "lion",
+      "chicken",
+      "cat",
+      "duck",
+      "sheep",
+      "elephant"
+    ],
+    "file": "N6_s1_native.png",
+    "prompt": "a photo of a lion, a chicken, a cat, a duck, a sheep and a elephant"
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "lion",
+      "chicken",
+      "cat",
+      "duck",
+      "sheep",
+      "elephant"
+    ],
+    "file": "N6_s1_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "lion",
+      "chicken",
+      "cat",
+      "duck",
+      "sheep",
+      "elephant"
+    ],
+    "file": "N6_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "panda",
+      "elephant",
+      "chicken",
+      "duck",
+      "bear",
+      "frog"
+    ],
+    "file": "N6_s2_native.png",
+    "prompt": "a photo of a panda, a elephant, a chicken, a duck, a bear and a frog"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "panda",
+      "elephant",
+      "chicken",
+      "duck",
+      "bear",
+      "frog"
+    ],
+    "file": "N6_s2_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "panda",
+      "elephant",
+      "chicken",
+      "duck",
+      "bear",
+      "frog"
+    ],
+    "file": "N6_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "pig",
+      "goat",
+      "lion",
+      "rabbit",
+      "frog",
+      "elephant"
+    ],
+    "file": "N6_s3_native.png",
+    "prompt": "a photo of a pig, a goat, a lion, a rabbit, a frog and a elephant"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "pig",
+      "goat",
+      "lion",
+      "rabbit",
+      "frog",
+      "elephant"
+    ],
+    "file": "N6_s3_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "pig",
+      "goat",
+      "lion",
+      "rabbit",
+      "frog",
+      "elephant"
+    ],
+    "file": "N6_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "arm": "native",
+    "targets": [
+      "sheep",
+      "panda",
+      "squirrel",
+      "deer",
+      "pig",
+      "fox",
+      "lion",
+      "duck"
+    ],
+    "file": "N8_s0_native.png",
+    "prompt": "a photo of a sheep, a panda, a squirrel, a deer, a pig, a fox, a lion and a duck"
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "arm": "slots",
+    "targets": [
+      "sheep",
+      "panda",
+      "squirrel",
+      "deer",
+      "pig",
+      "fox",
+      "lion",
+      "duck"
+    ],
+    "file": "N8_s0_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "arm": "rank1",
+    "targets": [
+      "sheep",
+      "panda",
+      "squirrel",
+      "deer",
+      "pig",
+      "fox",
+      "lion",
+      "duck"
+    ],
+    "file": "N8_s0_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "arm": "native",
+    "targets": [
+      "sheep",
+      "duck",
+      "cat",
+      "deer",
+      "chicken",
+      "owl",
+      "camel",
+      "elephant"
+    ],
+    "file": "N8_s1_native.png",
+    "prompt": "a photo of a sheep, a duck, a cat, a deer, a chicken, a owl, a camel and a elephant"
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "arm": "slots",
+    "targets": [
+      "sheep",
+      "duck",
+      "cat",
+      "deer",
+      "chicken",
+      "owl",
+      "camel",
+      "elephant"
+    ],
+    "file": "N8_s1_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "arm": "rank1",
+    "targets": [
+      "sheep",
+      "duck",
+      "cat",
+      "deer",
+      "chicken",
+      "owl",
+      "camel",
+      "elephant"
+    ],
+    "file": "N8_s1_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "arm": "native",
+    "targets": [
+      "owl",
+      "bear",
+      "panda",
+      "rabbit",
+      "fox",
+      "deer",
+      "monkey",
+      "turtle"
+    ],
+    "file": "N8_s2_native.png",
+    "prompt": "a photo of a owl, a bear, a panda, a rabbit, a fox, a deer, a monkey and a turtle"
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "arm": "slots",
+    "targets": [
+      "owl",
+      "bear",
+      "panda",
+      "rabbit",
+      "fox",
+      "deer",
+      "monkey",
+      "turtle"
+    ],
+    "file": "N8_s2_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "arm": "rank1",
+    "targets": [
+      "owl",
+      "bear",
+      "panda",
+      "rabbit",
+      "fox",
+      "deer",
+      "monkey",
+      "turtle"
+    ],
+    "file": "N8_s2_rank1.png",
+    "prompt": "a photo of a dog"
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "arm": "native",
+    "targets": [
+      "chicken",
+      "camel",
+      "pig",
+      "goat",
+      "eagle",
+      "elephant",
+      "deer",
+      "turtle"
+    ],
+    "file": "N8_s3_native.png",
+    "prompt": "a photo of a chicken, a camel, a pig, a goat, a eagle, a elephant, a deer and a turtle"
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "arm": "slots",
+    "targets": [
+      "chicken",
+      "camel",
+      "pig",
+      "goat",
+      "eagle",
+      "elephant",
+      "deer",
+      "turtle"
+    ],
+    "file": "N8_s3_slots.png",
+    "prompt": "a photo of a dog, a dog, a dog, a dog, a dog, a dog, a dog and a dog"
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "arm": "rank1",
+    "targets": [
+      "chicken",
+      "camel",
+      "pig",
+      "goat",
+      "eagle",
+      "elephant",
+      "deer",
+      "turtle"
+    ],
+    "file": "N8_s3_rank1.png",
+    "prompt": "a photo of a dog"
+  }
+]
