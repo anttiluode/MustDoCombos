@@ -1,0 +1,232 @@
+{
+  "kind_share": {
+    "context": {
+      "mean": 0.2729175934014413,
+      "n": 441
+    },
+    "sibling": {
+      "mean": 0.18066123508944631,
+      "n": 105
+    },
+    "cross": {
+      "mean": 0.28903580771690124,
+      "n": 1495
+    }
+  },
+  "random_change_expected": 0.05,
+  "scene_lifts_kinds": {
+    "farm": [
+      [
+        "plant",
+        1.1358910207978645
+      ],
+      [
+        "animal",
+        0.6921850369019562
+      ],
+      [
+        "matter",
+        0.4017666320089141
+      ],
+      [
+        "sky",
+        0.293158297309409
+      ]
+    ],
+    "sea": [
+      [
+        "land",
+        0.9920109011588493
+      ],
+      [
+        "vehicle",
+        0.8320126121524614
+      ],
+      [
+        "myth",
+        0.5113496260396794
+      ],
+      [
+        "matter",
+        0.40471228868715675
+      ]
+    ],
+    "kitchen": [
+      [
+        "kitchen",
+        1.7252554068927388
+      ],
+      [
+        "furniture",
+        1.3176165322776623
+      ],
+      [
+        "food",
+        0.5576474349329381
+      ],
+      [
+        "music",
+        0.4893490418956815
+      ]
+    ],
+    "battle": [
+      [
+        "war",
+        1.6836268335203948
+      ],
+      [
+        "matter",
+        0.8619735653730326
+      ],
+      [
+        "plant",
+        0.532782941255515
+      ],
+      [
+        "music",
+        0.5078164893678779
+      ]
+    ],
+    "fairytale": [
+      [
+        "myth",
+        1.5212944030389701
+      ],
+      [
+        "furniture",
+        0.5050504611467127
+      ],
+      [
+        "war",
+        0.4630667185437391
+      ],
+      [
+        "matter",
+        0.4240470946432081
+      ]
+    ],
+    "city": [
+      [
+        "plant",
+        0.8186410974606354
+      ],
+      [
+        "music",
+        0.7912122260500805
+      ],
+      [
+        "person",
+        0.6568356999725823
+      ],
+      [
+        "matter",
+        0.4951120491198683
+      ]
+    ],
+    "space": [
+      [
+        "sky",
+        1.6649507005510429
+      ],
+      [
+        "vehicle",
+        0.77275662434243
+      ],
+      [
+        "myth",
+        0.6120860419078579
+      ],
+      [
+        "matter",
+        0.4583458004914272
+      ]
+    ]
+  },
+  "word_wins_own_readout": {
+    "neutral": 0.9841269841269841,
+    "farm": 0.8412698412698413,
+    "sea": 0.8253968253968254,
+    "kitchen": 0.873015873015873,
+    "battle": 0.9206349206349206,
+    "fairytale": 0.873015873015873,
+    "city": 0.9206349206349206,
+    "space": 0.9047619047619048
+  },
+  "model": "Qwen/Qwen3-1.7B",
+  "layer": 23,
+  "targets": [
+    "dog",
+    "horse",
+    "cow",
+    "cat",
+    "fish",
+    "bird",
+    "owl",
+    "snake",
+    "dragon",
+    "apple",
+    "bread",
+    "cheese",
+    "honey",
+    "coffee",
+    "wine",
+    "milk",
+    "tree",
+    "flower",
+    "grass",
+    "mushroom",
+    "moon",
+    "star",
+    "cloud",
+    "storm",
+    "boat",
+    "ship",
+    "car",
+    "train",
+    "rocket",
+    "sword",
+    "shield",
+    "cannon",
+    "knife",
+    "cup",
+    "pot",
+    "bowl",
+    "key",
+    "rope",
+    "lamp",
+    "clock",
+    "book",
+    "map",
+    "coin",
+    "ring",
+    "hat",
+    "crown",
+    "boot",
+    "house",
+    "castle",
+    "tower",
+    "bridge",
+    "church",
+    "king",
+    "soldier",
+    "sailor",
+    "farmer",
+    "chef",
+    "witch",
+    "rock",
+    "sand",
+    "fire",
+    "ice",
+    "gold"
+  ],
+  "scenes": {
+    "neutral": "This is a {w}",
+    "farm": "On the old farm, among the barns and the fields, there was a {w}",
+    "sea": "Far out at sea, beneath the waves and the gulls, there was a {w}",
+    "kitchen": "In the busy kitchen, next to the stove and the pans, there was a {w}",
+    "battle": "On the battlefield, among the soldiers and the cannons, there was a {w}",
+    "fairytale": "In the enchanted castle of the old fairy tale, there was a {w}",
+    "city": "In the crowded city street, between the cars and the shops, there was a {w}",
+    "space": "Far away in outer space, between the planets and the stars, there was a {w}"
+  }
+}
